@@ -157,7 +157,7 @@
 </head>
 
 <body>
-  <div class="header">V25080101(Knight Nguyen)</div>
+  <div class="header">V25060023(Lai Ngoc Anh)</div>
   <div class="card">
     <div class="card-header relative">
       <p>将二维码对准扫描器扫码出场</p>
@@ -217,8 +217,8 @@
 
       // Đây là phần dữ liệu chính bạn muốn mã hóa
       // Càng dài, mã QR càng phức tạp
-      const employeeId = "V25080101";
-      const employeeName = "Knight Nguyen";
+      const employeeId = "V25060023";
+      const employeeName = "Lai Ngoc Anh";
       const uniqueToken = Math.random().toString(36).substring(2) + Date.now().toString(36); // Token ngẫu nhiên
       const accessData = `https://Wistron.com/access?id=${employeeId}&name=${encodeURIComponent(employeeName)}&time=${encodeURIComponent(formattedTime)}&token=${uniqueToken}`;
       const qrcodeElement = document.getElementById('qrcode');
